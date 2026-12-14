@@ -211,9 +211,15 @@ a{color:var(--accent)}
 
   <p>Ein Hinweis, der in beiden Fällen gilt: Eine neue Karte löst keine alte Forderung. Wer die Karte wechselt und danach nichts weiter tut, hat am Ende zwei Probleme – die offene Rechnung und die Blockade, die sie verursacht.</p>
 
-  <h3 id="verifizierung">„Verifizierung erforderlich“ ist nicht die Zwei-Faktor-Anmeldung</h3>
+  <h2 id="was-bedeutet">Was bedeutet „Verifizierung erforderlich“ im App Store?</h2>
 
-  <p>Wer nach dieser Meldung sucht, landet fast immer auf Seiten zur <b>Zwei-Faktor-Authentifizierung</b> – also zur Bestätigung per Code beim Anmelden (Apple-Seite 102606). Das ist ein anderes Problem. Beide Wege benutzen das Wort „Verifizierung“, meinen aber nichts Ähnliches:</p>
+  <p>Kurz: Es ist <b>keine Sicherheitswarnung, kein gehackter Account und keine Zwei-Faktor-Anmeldung</b>. Es ist derselbe Zustand wie „Abrechnungsproblem bei einem früheren Kauf“ – nur mit anderem Wortlaut. Apple schreibt beide Sätze in einer Zeile zusammen: „Wenn die Meldung ‚Abrechnungsproblem bei einem früheren Kauf‘ <i>oder</i> ‚Verifizierung erforderlich‘ angezeigt wird, hast du eine ausstehende Rechnung.“</p>
+
+  <p>Daraus folgt die wichtigste Konsequenz für alles Weitere: Solange diese Rechnung offen ist, prüft Apple bei <b>jedem</b> Download die hinterlegte Zahlungsmethode – auch bei kostenlosen Apps. Wer nach der Meldung „<a href="#was-bedeutet">Verifizierung erforderlich im App Store</a>“ sucht und eine Anleitung zur Kontosicherheit bekommt, ist auf der falschen Seite.</p>
+
+  <h2 id="verifizierung">Verifizierung erforderlich oder Zwei-Faktor-Authentifizierung? So unterscheidest du es</h2>
+
+  <p>Beide Wege benutzen das Wort „Verifizierung“, meinen aber nichts Ähnliches. Die Unterscheidung dauert drei Sekunden, wenn man auf den Punkt achtet, an dem die Meldung erscheint:</p>
 
   <table>
     <thead>
@@ -221,7 +227,7 @@ a{color:var(--accent)}
     </thead>
     <tbody>
       <tr>
-        <td>„Verifizierung erforderlich“ im Zusammenhang mit einem Kauf oder einer Rechnung</td>
+        <td>„Verifizierung erforderlich“ im Zusammenhang mit einem Kauf, Download oder einer Rechnung</td>
         <td>Zahlungsdaten, die Apples Prüfung nicht bestehen – dieselbe Ursache wie „Abrechnungsproblem bei einem früheren Kauf“</td>
         <td>Seite 118284: Zahlungsmethode und Rechnungsdaten, wie oben beschrieben</td>
       </tr>
@@ -238,9 +244,72 @@ a{color:var(--accent)}
     </tbody>
   </table>
 
-  <p>Die Unterscheidung ist praktisch wichtig, weil die falsche Anleitung nichts kaputt macht, aber Zeit kostet: Wer bei einer offenen Rechnung seinen Account neu verifiziert, hat am Ende weiterhin eine offene Rechnung – und zusätzlich ein neues Gerät als vertrauenswürdig eingetragen. Die Reihenfolge bleibt: erst prüfen, <i>wo</i> die Meldung erscheint (beim Kauf oder beim Anmelden), dann die passende Anleitung nehmen.</p>
+  <p>Drei Prüfpunkte, mit denen die Zuordnung in der Praxis immer klappt:</p>
 
-  <p>Ein Sonderfall, der in Foren oft auftaucht: Die Meldung erscheint beim Kauf, die Zahlungsdaten stimmen aber augenscheinlich. Dann liegt es meist an der Kombination aus Rechnungsland und hinterlegter Adresse – nicht an einem Tippfehler. Auch dafür gilt die Regel von oben: Die Angaben müssen mit dem übereinstimmen, was bei der Bank hinterlegt ist, nicht mit dem, was plausibel klingt.</p>
+  <ol>
+    <li><b>Wann erscheint sie?</b> Beim Tippen auf „Laden“ oder „Kaufen“ → Zahlung. Beim Anmelden auf einem neuen Gerät oder beim Öffnen einer App, die einen sechsstelligen Code verlangt → Zwei-Faktor.</li>
+    <li><b>Was wird verlangt?</b> Ein Code, der an ein anderes Gerät geschickt wird → Zwei-Faktor. Eine Zahlungsmethode oder das Begleichen eines Betrags → Zahlung.</li>
+    <li><b>Verschwindet sie nach dem Code?</b> Ja → Zwei-Faktor war das Thema. Nein, der Download startet weiterhin nicht → zurück zur Zahlung.</li>
+  </ol>
+
+  <p>Die Unterscheidung ist praktisch wichtig, weil die falsche Anleitung nichts kaputt macht, aber Zeit kostet: Wer bei einer offenen Rechnung seinen Account neu verifiziert, hat am Ende weiterhin eine offene Rechnung – und zusätzlich ein neues Gerät als vertrauenswürdig eingetragen.</p>
+
+  <p>Ein Sonderfall, der in Foren oft auftaucht: Die Meldung erscheint beim Kauf, die Zahlungsdaten stimmen aber augenscheinlich. Dann liegt es meist an der Kombination aus Rechnungsland und hinterlegter Adresse – nicht an einem Tippfehler. Auch dafür gilt: Die Angaben müssen mit dem übereinstimmen, was bei der Bank hinterlegt ist, nicht mit dem, was plausibel klingt.</p>
+
+  <h2 id="zahlung-korrigieren">Zahlungsmethode korrigieren und Zahlung erneut auslösen</h2>
+
+  <p>Die Reihenfolge ist der ganze Trick – und genau die Stelle, an der die meisten Anleitungen im Netz abkürzen. Wer nur „erneut versuchen“ tippt, wiederholt denselben Fehler mit denselben Daten. Die vier Schritte stehen oben unter <a href="#abgelehnt">„Wenn die Zahlungsmethode weiterhin abgelehnt wird“</a>; hier nur die Bildschirmwege und die Abbruchbedingungen:</p>
+
+  <ol>
+    <li><b>Einstellungen → dein Name → „Zahlung &amp; Versand“.</b> Dort steht die aktuell hinterlegte Methode mit Rechnungsadresse.</li>
+    <li><b>Rechnungsdaten Zeichen für Zeichen abgleichen.</b> Name, Straße, Postleitzahl, Ort – gegen das, was bei der Bank hinterlegt ist. Ein „ß“ statt „ss“ oder eine alte Postleitzahl reicht für eine dauerhafte Ablehnung.</li>
+    <li><b>Neue Methode hinzufügen, alte entfernen.</b> Nicht nur nach hinten sortieren: Solange die alte Karte in der Liste steht, kann Apple sie weiter versuchen.</li>
+    <li><b>Kauf erneut auslösen.</b> Erst jetzt, nicht vorher.</li>
+  </ol>
+
+  <p>Bricht einer der Schritte ab, ist die Ursache fast immer eine dieser drei: die Bank blockiert Online- oder Auslandszahlungen (Anruf bei der Bank, nicht bei Apple); die Karte ist eine Prepaid- oder Debitkarte ohne Deckung für wiederkehrende Zahlungen; die Rechnungsadresse liegt in einem anderen Land als der App-Store-Account. Für den letzten Fall gibt es keine Umgehung – Land des Accounts und Rechnungsland müssen zusammenpassen.</p>
+
+  <h2 id="bleibt">Wenn die Verifizierung trotz korrigierter Zahlung bleibt</h2>
+
+  <p>Drei Restfälle, die nach dem korrekten Durchlauf übrig bleiben. Jeder hat eine andere nächste Aktion:</p>
+
+  <table>
+    <thead>
+      <tr><th>Was du siehst</th><th>Was es bedeutet</th><th>Nächster Schritt</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Die neue Karte wird sofort abgelehnt, ohne Bestätigungsseite der Bank</td>
+        <td>Die Bank hat die Zahlung gar nicht erst gesehen – Sperre für Online-/Auslandszahlungen oder Karte nicht für wiederkehrende Zahlungen freigegeben</td>
+        <td>Bei der Bank anrufen, Sperre aufheben lassen, dann erneut versuchen</td>
+      </tr>
+      <tr>
+        <td>Die Meldung bleibt, obwohl eine Zahlung als erfolgreich bestätigt wurde</td>
+        <td>Die offene Rechnung aus der Vergangenheit ist noch nicht beglichen; erfolgreiche neue Käufe laufen daran vorbei</td>
+        <td>Offenen Betrag zuerst schließen – per erneutem Versuch oder per Geschenkkarte, die direkt auf das Guthaben einzahlt</td>
+      </tr>
+      <tr>
+        <td>Die Meldung erscheint nur bei manchen Apps oder nur bei Abos</td>
+        <td>Die betroffene Zahlung hängt an einem Abo mit eigenem Retry-Zyklus; andere Käufe nutzen eine andere Methode</td>
+        <td>Im Abo-Bereich prüfen, welche Methode dort hinterlegt ist, und diese separat korrigieren</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>Der zweite Fall ist der häufigste und der am schlechtesten verstandene: Eine neue Karte löst keine alte Forderung. Wer die Karte wechselt und danach nichts weiter tut, hat am Ende zwei Probleme – die offene Rechnung und die Blockade, die sie verursacht.</p>
+
+  <h2 id="fehlannahmen">Häufige Fehlannahmen</h2>
+
+  <p>Die Anleitungen, die bei dieser Meldung ganz oben stehen, wiederholen vier Sätze. Drei davon sind falsch, einer ist nur unvollständig:</p>
+
+  <ol>
+    <li><b>„Starte das iPhone neu.“</b> Hilft nicht. Die Meldung kommt vom Zahlungsserver, nicht vom Gerät; ein Neustart ändert daran nichts. Dass es manchmal danach weitergeht, liegt daran, dass in der Zwischenzeit eine Retry-Zahlung durchging.</li>
+    <li><b>„Lösche die App und lade sie neu.“</b> Hilft nicht. Die Sperre sitzt am Account, nicht an der App – der neue Download scheitert an derselben Prüfung.</li>
+    <li><b>„Ruf den Support an.“</b> Ist der letzte, nicht der erste Schritt. Ohne beglichene Rechnung und korrigierte Daten kann der Support die Meldung nicht auflösen.</li>
+    <li><b>„Das passiert nur bei kostenlosen Apps.“</b> Halb richtig: Es passiert <i>auch</i> bei kostenlosen Apps, weil Apple bei jedem Download die hinterlegte Methode prüft. Es ist aber kein Fehler der App.</li>
+  </ol>
+
+  <p>Die gemeinsame Wurzel aller vier Fehlannahmen: Sie behandeln „Verifizierung erforderlich“ als Geräte- oder App-Problem. Es ist ein Kontozustand mit einer offenen Rechnung – und verschwindet erst, wenn diese Rechnung beglichen ist.</p>
 
   <h2>Häufige Fragen</h2>
 
