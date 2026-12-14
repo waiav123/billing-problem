@@ -133,7 +133,7 @@ a{color:var(--accent)}
   <p>Apple formuliert es knapp: „Nachdem du den ausstehenden Betrag bezahlt hast, kannst du wieder neue Käufe tätigen oder Abonnements verwenden.“ In der Praxis heißt das:</p>
 
   <ol>
-    <li><b>Der Download-Sperre fällt sofort weg</b> – kostenlose Apps lassen sich wieder laden, meist ohne Neustart.</li>
+    <li><b>Die Download-Sperre fällt sofort weg</b> – kostenlose Apps lassen sich wieder laden, meist ohne Neustart.</li>
     <li><b>Abos funktionieren wieder</b>, sofern sie nicht in der Zwischenzeit ausgelaufen sind. Ein Abo, dessen Laufzeit während der Blockade endete, wird nicht rückwirkend verlängert.</li>
     <li><b>Die Meldung kann kurz bleiben</b>, wenn mehrere alte Bestellungen offen sind. Dann den Vorgang wiederholen, bis sie verschwindet.</li>
   </ol>
@@ -154,6 +154,60 @@ a{color:var(--accent)}
   </table>
 
   <p>Die dritte Zeile ist die, die in den Anleitungen mit der ersten verwechselt wird. „Karte abgelaufen“ erklärt eine abgelehnte Zahlung, nicht eine offene Rechnung aus der Vergangenheit.</p>
+
+  <h2 id="abgelehnt">Wenn die Zahlungsmethode weiterhin abgelehnt wird</h2>
+
+  <p>Das ist der Fall direkt nach dem Abschnitt oben: Du hast die Karte gewechselt, die neue Karte wird beim ersten Versuch trotzdem abgelehnt. Dafür hat Apple eine eigene Seite (108095), die in den deutschsprachigen Anleitungen fast nie verlinkt wird – obwohl dort der Satz steht, der das Problem meistens erklärt.</p>
+
+  <div class="callout">
+    <b>Apple, Seite 108095, wörtlich:</b> „Füge eine andere Zahlungsmethode hinzu, entferne dann die alte und versuche erneut, deinen Kauf zu tätigen. Vergewissere dich, dass deine Rechnungsdaten korrekt eingegeben wurden.“
+  </div>
+
+  <p>Und der zweite Satz, an dem die meisten hängen bleiben:</p>
+
+  <div class="callout">
+    „Überprüfe, ob dein Name, deine Rechnungsadresse und andere Informationen richtig geschrieben sind. Deine Rechnungsdaten müssen mit den bei deinem Finanzinstitut hinterlegten Informationen übereinstimmen.“
+  </div>
+
+  <p>Das ist der Unterschied zwischen „Karte kaputt“ und „Angaben passen nicht zusammen“. Steht auf der Karte „M. Müller“, in den Apple-Daten aber „Max Mueller“, weist die Bank ab – dauerhaft, egal wie oft du es versuchst. Dasselbe gilt für eine Rechnungsadresse, die nach einem Umzug noch die alte ist.</p>
+
+  <p>Die beiden Meldungen hängen also zusammen, aber in einer Richtung: <b>Eine abgelehnte Zahlung ist die Ursache, das Abrechnungsproblem ist die Folge.</b> Bleibt eine Abbuchung liegen, entsteht genau das offene Guthaben aus dem ersten Teil dieser Seite. Deshalb steht auf dieser Seite beides – und deshalb ist die Reihenfolge wichtig.</p>
+
+  <table>
+    <thead>
+      <tr><th>Situation</th><th>Was Apple dazu schreibt</th><th>Was zuerst zu tun ist</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Karte wird abgelehnt, kein offener Betrag</td>
+        <td>Neue Methode hinzufügen, alte entfernen, Kauf erneut versuchen</td>
+        <td>Angaben buchstabengleich mit den Bankdaten abgleichen</td>
+      </tr>
+      <tr>
+        <td>Offener Betrag aus früherem Kauf</td>
+        <td>Betrag begleichen – per erneutem Versuch oder Geschenkkarte</td>
+        <td>Erst begleichen, sonst blockiert das Guthaben jeden neuen Versuch</td>
+      </tr>
+      <tr>
+        <td>Beides gleichzeitig</td>
+        <td>Apple beschreibt die Fälle getrennt, nicht in Kombination</td>
+        <td>Offenen Betrag zuerst schließen, danach die neue Karte testen</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>Die dritte Zeile ist unsere Lesart der beiden Seiten zusammen: Solange ein offenes Guthaben besteht, sind neue Käufe gesperrt – ein Kartentest ist dann gar nicht möglich, er scheitert an der Sperre, nicht an der Karte. Wer beide Meldungen sieht, sollte also nicht mit dem Kartenwechsel anfangen.</p>
+
+  <h3>Die vier Schritte in der Reihenfolge, die Apple vorgibt</h3>
+
+  <ol>
+    <li><b>Neue Zahlungsmethode hinzufügen.</b> Einstellungen → dein Name → „Zahlung &amp; Versand“. Apple: „Tippe in den Einstellungen auf deinen Namen. Tippe auf ‚Zahlung &amp; Versand‘. Melde dich bei deinem Apple Account an, falls du dazu aufgefordert wirst.“</li>
+    <li><b>Alte Methode entfernen.</b> Erst danach versucht Apple die neue: „Entferne dann die alte Zahlungsmethode, und versuche erneut, deinen Kauf zu tätigen.“ Wer die alte Karte nur nach hinten sortiert, ändert nichts an der Reihenfolge, in der abgebucht wird.</li>
+    <li><b>Rechnungsdaten prüfen.</b> Name, Rechnungsadresse, Kartenablaufdatum – Zeichen für Zeichen gegen das abgleichen, was bei der Bank hinterlegt ist, nicht gegen das, was auf der Karte gedruckt steht.</li>
+    <li><b>Kauf erneut auslösen.</b> Bleibt es bei der Ablehnung, ist der nächste Schritt nicht „noch eine Karte“, sondern ein Anruf bei der Bank: internationale oder Online-Zahlungen werden bei manchen Instituten standardmäßig gesperrt. Diesen Punkt nennt Apple nicht – er ist in der Praxis aber die häufigste Ursache, nachdem die Daten stimmen.</li>
+  </ol>
+
+  <p>Ein Hinweis, der in beiden Fällen gilt: Eine neue Karte löst keine alte Forderung. Wer die Karte wechselt und danach nichts weiter tut, hat am Ende zwei Probleme – die offene Rechnung und die Blockade, die sie verursacht.</p>
 
   <h2>Häufige Fragen</h2>
 
@@ -176,7 +230,7 @@ a{color:var(--accent)}
 <footer class="site">
   <div class="wrap">
     <p>Billing Problem · Nur öffentlich dokumentierte Informationen. Keine Konten, keine Zahlungen, keine Vermittlung.</p>
-    <p>Quelle: Apple Support, Seite 118284 (de-de). Stand der Prüfung: 15.12.2026.</p>
+    <p>Quelle: Apple Support, Seiten 118284 und 108095 (de-de). Stand der Prüfung: 15.12.2026.</p>
   </div>
 </footer>
 
